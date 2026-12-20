@@ -1,0 +1,4 @@
+{
+  "enabled": true,
+  "webhook_url": "https://discord.com/api/webhooks/ID/TOKEN"
+}

@@ -1,0 +1,44 @@
+ALERTAS NA VPS COM SEU COMPUTADOR DESLIGADO
+
+O jogo, o leitor e o webhook precisam estar configurados DENTRO da VPS.
+A VPS precisa permanecer ligada e com internet. Seu computador pessoal pode
+ficar desligado; ele serve apenas para acessar a VPS.
+
+COMO SAIR DO RDP SEM ENCERRAR A SESSAO GRAFICA
+
+1. Na VPS, abra o jogo e o leitor, selecione a area e inicie a leitura.
+   Mantenha o jogo visivel e minimize apenas o leitor.
+2. Confirme que uma mensagem nova dispara um alerta Discord.
+3. DENTRO da VPS, clique com o botao direito em
+   Sair-do-RDP-manter-alertas.bat e escolha Executar como administrador.
+4. O atalho usa tscon para transferir sua sessao atual para o console da VPS.
+   Ele desconecta o RDP e deixa o Windows da VPS desbloqueado para a captura.
+   Nao use Encerrar sessao/Sair do Windows.
+5. Confira a tela pelo Console/VNC do painel da HostMF. O jogo e o leitor
+   devem continuar na mesma sessao. Teste outro alerta depois de sair do RDP.
+   O acesso VNC/Console e diferente de RDP WEB/Console Web baseado em RDP.
+6. Depois de confirmar o teste, seu computador pessoal pode ser desligado.
+
+LIMITES
+
+O atalho nao modifica politicas de bloqueio, suspensao, energia ou reinicio.
+Se o Windows bloquear a sessao, suspender, reiniciar ou o jogo desconectar,
+a captura podera parar. O atalho nao inicia o jogo/leitor apos um reboot.
+Durante Captura pausada nao ha deteccao de mensagens.
+
+Este procedimento exige um console grafico funcional na VPS. Se tscon falhar
+ou nao houver imagem depois da transferencia, use o VNC real do provedor para
+abrir a sessao e iniciar jogo/leitor nela. Se o console continuar sem imagem,
+sera necessario conferir o driver de video/sessao com o suporte do provedor.
+Nao foi validado diretamente na sua VPS: teste antes de depender dos alertas.
+
+O Windows da VPS ficara desbloqueado. Use apenas em uma VPS sob seu controle.
+O script nao altera nem transmite a senha do Windows.
+
+HOSTMF
+Os paineis variam. A documentacao distingue VNC/Console de RDP WEB:
+https://docs.hostmf.com.br/vps/qual-e-o-meu/
+https://docs.hostmf.com.br/vps-1/emergencia/
+
+PROCEDIMENTO TSCON
+https://support.smartbear.com/testcomplete/docs/testing-with/running/via-rdp/keeping-computer-unlocked.html

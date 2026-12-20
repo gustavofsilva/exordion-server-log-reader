@@ -1,0 +1,7 @@
+{
+  "account_sid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "auth_token": "INSIRA_O_TOKEN_LOCALMENTE",
+  "from": "whatsapp:+14155238886",
+  "to": "whatsapp:+55DDDNUMERO",
+  "content_sid": "HXxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+}
